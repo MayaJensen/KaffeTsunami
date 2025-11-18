@@ -1,21 +1,23 @@
 :root {
   /* Colours */
-  --color-bg: #c0a898; /* page background /*
+
+  --color-bg: light-dark(#c0a898, #1e1b19);
 
   /* Header */
-  --color-head-bg: #a42419;
+  --color-head-bg: light-dark(#a42419, #a42419);
 
   /* Logotype */
-  --color-logotype-bg: #ffffff;
-  --color-text-logotype: #7f1b15;
+  --color-logotype-bg: light-dark(#ffffff, #7f1b15);
+  --color-text-logotype: light-dark(#7f1b15, #ebdbce);
   --font-logotype-size: 3rem;
 
   /* Global menu */
-  --color-menu-bg: #a88265;
+  --color-menu-bg: light-dark(#a88265, #3b312c);
+
   /* Links */
-  --color-link-bg: #ebdbce;
-  --color-link-hover: #fff; /* used */
-  --color-link-active: #99958f; /* used */
+  --color-link-bg: light-dark(#ebdbce, #646464);
+  --color-link-hover: light-dark(#ffffff, #f0710a);
+  --color-link-active: light-dark(#99958f, #a42419);
   --border-radius-links: 100px;
 
   /* Headlines og rubrik */
@@ -23,27 +25,29 @@
   --font-sub1-size: 3rem;
   --font-h2-size: 2.25rem;
   --font-h3-size: 2rem;
-  --color-headline-bg: #b4a69b;
-  --color-headline-text-page: #ebdbce;
+
+  --color-headline-bg: light-dark(#b4a69b, #7f1b15);
+  --color-headline-text-page: light-dark(#ebdbce, #ebdbce);
 
   /* Tekst */
-  --color-text: #000;
-  --color-text-inverted: #ebdbce;
+  --color-text: light-dark(#000, #ebdbce);
+  --color-text-inverted: light-dark(#ebdbce, #ebdbce);
 
-  /*  Marginer */
+  /* Marginer */
   --margin-head-bottom: 5px;
 
   /* Borders */
   --border-radius: 5px;
 
   /* Cards */
-  --color-card-bg: #ffffff;
-  --color-cta-card-bg: #7f1b15;
-  /* news-cards */
-  --color-news-bg: #ebdbce;
-  --color-news-bg-inverted: #a42419;
-  --color-cta-newscard-bg: #a88265;
-  --color-cta-newscard-bg-inverted: #ebdbce;
+  --color-card-bg: light-dark(#ffffff, #3b312c);
+  --color-cta-card-bg: light-dark(#7f1b15, #ff0e00);
+
+  /* News-cards */
+  --color-news-bg: light-dark(#ebdbce, #3c342d);
+  --color-news-bg-inverted: light-dark(#a42419, #7f1b15);
+  --color-cta-newscard-bg: light-dark(#a88265, #52443b);
+  --color-cta-newscard-bg-inverted: light-dark(#ebdbce, #3c342d);
 
   /* Fonts */
   --font-family-sans: "rubik", ui-sans-serif;
@@ -63,7 +67,14 @@
   --form-submit-size: 1rem;
 
   /* Infographics */
-  --color-info-bg: #4e3b2f;
-  --color-infobox-1-bg: #ebdbce;
-  --color-infobox-2-bg: #ebdbce;
+  --color-info-bg: light-dark(#4e3b2f, #2b2824);
+  --color-infobox-1-bg: light-dark(#ebdbce, #646464);
+  --color-infobox-2-bg: light-dark(#ebdbce, #646464);
+
+  /* form */
+  --info-background-color: ;
+}
+
+html.dark {
+  color-scheme: dark;
 }
