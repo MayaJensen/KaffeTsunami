@@ -47,7 +47,7 @@
 
 #webform {
   flex: 2;
-  background: #4e3b2f;
+  background: light-dark(#4e3b2f, #7f1b15);
   padding: 30px;
   border-radius: 20px;
   color: white;
@@ -56,11 +56,11 @@
 /* informationer */
 fieldset {
   flex: 2;
-  background: #ebdbcec0;
+  background: light-dark(#ebdbcec0, #52423a);
 
   padding: 30px;
   border-radius: 20px;
-  color: rgba(0, 0, 0, 0.504);
+  color: light-dark(rgba(0, 0, 0, 0.504), #fffae2);
   margin-bottom: 20px;
 }
 .overskrift1 {
@@ -111,14 +111,14 @@ fieldset {
   padding: 0.7rem 0.9rem;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 8px;
-  background: rgb(255, 255, 255);
+  background: light-dark(rgb(255, 255, 255), #cec2b5);
   margin-bottom: 20px;
 }
 
 /* skadevurdering */
 
 .skadevurdering {
-  background: #cec2b5;
+  background: light-dark(#cec2b5, #52423a);
   padding: 30px;
   border-radius: 35px;
   display: inline-flex;
@@ -223,7 +223,7 @@ fieldset {
 
   display: none;
   width: 220px;
-  background: #fff6dd;
+  background: light-dark(#fff6dd, #7f1b15);
   border: 1px solid #cab889;
   padding: 10px;
   border-radius: 6px;
@@ -241,7 +241,7 @@ fieldset {
   width: 100%;
   margin-top: 2rem;
 
-  background: #ebdbcec0; /* ydre beige ramme */
+  background: light-dark(#ebdbcec0, #3b312c); /* ydre beige ramme */
   padding: 2rem;
   border-radius: 30px;
 
@@ -258,18 +258,18 @@ fieldset {
   margin-top: 1rem;
   padding: 1.5rem;
 
-  background: #ebdbce; /* lysere beige (inner box) */
+  background: light-dark(#ebdbce, #52423a); /* lysere beige (inner box) */
   border: none;
   border-radius: 22px;
   resize: none;
 
   font-size: 0.9rem;
-  color: #4a3c33;
+  color: light-dark(#4a3c33, #ebdbce);
 }
 
 /* Placeholder */
 .skadebeskrivelse textarea::placeholder {
-  color: rgba(0, 0, 0, 0.4);
+  color: light-dark(rgba(0, 0, 0, 0.4), #ebdbce);
   font-size: 0.9rem;
   font-weight: lighter;
   cursor: pointer;
@@ -279,7 +279,7 @@ button {
   padding: 0.7rem 3rem;
   border: 1px solid rgba(0, 0, 0, 0.2);
   border-radius: 8px;
-  background: #a42419;
+  background: light-dark(#a42419, #ff0e00);
   margin-top: 20px;
   margin-left: 10px;
   color: #fff9e2;
@@ -293,7 +293,7 @@ button:hover {
 
 /* summery */
 #form-summary {
-  background: #3b2b22;
+  background: light-dark(#3b2b22, #3b2b22);
   /* margin: 1px; */
 }
 
@@ -307,6 +307,6 @@ button:hover {
 #sum {
   padding: 5px;
   font-size: 1rem;
-  background: #ebdbce;
+  background: light-dark(#ebdbce, #52423a);
   border-radius: 8px;
 }

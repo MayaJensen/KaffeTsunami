@@ -1,7 +1,40 @@
 html {
+  color-scheme: light;
+
   font-family: var(--font-family-sans);
   color: var(--color-text);
   background-color: var(--color-bg);
+}
+
+html.dark {
+  color-scheme: dark;
+}
+
+#changeBtn {
+  position: fixed; /* Gør knappen fast på skærmen */
+  top: 20px; /* 20px fra toppen */
+  right: 20px; /* 20px fra højre side */
+}
+#changeBtn {
+  background-color: #ffdfcf; /* Blå baggrundsfarve */
+  color: rgb(68, 65, 64); /* Hvid tekst */
+  border: none; /* Ingen kantlinje */
+  padding: 8px 16px; /* Mindre padding for at gøre knappen kompakt */
+  font-size: 16px; /* Moderat tekststørrelse */
+  border-radius: 5px; /* Runde hjørner */
+  cursor: pointer; /* Ændrer musen til et pointer-ikon */
+  transition: background-color 0.3s, transform 0.2s; /* Glidende overgangseffekter */
+}
+
+#changeBtn:hover {
+  background-color: #ffdfcf; /* Mørkere blå ved hover */
+  transform: translateY(-2px); /* Løfter knappen lidt ved hover */
+}
+
+#changeBtn:active {
+  transform: translateY(
+    0
+  ); /* Returnerer knappen til sin normale position ved klik */
 }
 
 header {
